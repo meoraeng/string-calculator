@@ -7,7 +7,8 @@ import (
 )
 
 func TestSearchCustomSeparator(t *testing.T) {
-	actual := searchCustomSeparator("//.\n")
+	actual, _, _ := searchCustomSeparator("//.\n")
+
 	expected := "."
 
 	assert.Equal(t, expected, actual)
